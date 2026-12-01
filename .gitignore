@@ -5,7 +5,9 @@
 venv/
 .venv/
 env/
+.env/
 ENV/
+.ENV/
 
 # =========================
 # Python
@@ -63,7 +65,7 @@ coverage.xml
 # =========================
 .env
 .env.*
-!.env.example
+
 
 # =========================
 # Logs

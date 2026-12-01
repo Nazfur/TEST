@@ -3,7 +3,8 @@
 # by the following command:
 #
 #    pip-compile requirements.in
-#
+
+
 bandit==1.7.10
     # via -r requirements.in
 black==24.10.0
